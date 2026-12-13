@@ -18,6 +18,7 @@ with its states activated by gain of appropriate sound channel.
 
 ## Screenshots:
 [![Demo Video](@Screenshots/v1.png)](x)
+
 Click on the image to see the Demo video.
 
 Tasks that need to be done: 
